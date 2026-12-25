@@ -2308,3 +2308,36 @@ a {
     display: none !important;
   }
 }
+
+/* =========================================================
+   HIDE SECTION & PROJECT NUMBER LABELS
+========================================================= */
+
+.hero-kicker,
+.glass-index,
+.hero-bottom span:last-child,
+.section-number,
+.project-number,
+.sub-header > div > span,
+.service > span {
+  display: none !important;
+}
+
+/* Keep Services grid aligned now that the number column is hidden */
+.service {
+  grid-template-columns: 1fr minmax(250px, 0.618fr);
+}
+
+/* Keep Project info tight without the number gap */
+.project-info {
+  gap: 0;
+}
+
+@media (max-width: 900px) {
+  .service {
+    grid-template-columns: 1fr;
+  }
+  .service p {
+    grid-column: 1;
+  }
+}

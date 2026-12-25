@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
   let cursorX = mouseX;
   let cursorY = mouseY;
 
-  let cursorVisible = true;
+  let cursorVisible = false;
 
   window.addEventListener("mousemove", (e) => {
     mouseX = e.clientX;
@@ -42,11 +42,19 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  window.addEventListener("mouseleave", () => {
+  document.addEventListener("mouseleave", () => {
     cursorVisible = false;
 
     if (cursor) {
       cursor.style.opacity = "0";
+    }
+  });
+
+  document.addEventListener("mouseenter", () => {
+    cursorVisible = true;
+
+    if (cursor) {
+      cursor.style.opacity = "1";
     }
   });
 
@@ -74,7 +82,7 @@ document.addEventListener("DOMContentLoaded", () => {
   ======================================================= */
 
   const cursorTargets = document.querySelectorAll(
-    "[data-cursor], a, button, .project-media, .vertical-card"
+    "[data-cursor], a, button"
   );
 
   function setCursorState(state, label = "") {
@@ -86,6 +94,7 @@ document.addEventListener("DOMContentLoaded", () => {
       "play",
       "investigate",
       "email",
+      "contact",
       "sound",
       "close"
     );
@@ -275,9 +284,9 @@ document.addEventListener("DOMContentLoaded", () => {
     video.addEventListener("click", (event) => {
 
       /*
-       * Ignore the click if it came from the sound button.
-       * This prevents clicking the sound icon from restarting
-       * the video.
+- Ignore the click if it came from the sound button.
+- This prevents clicking the sound icon from restarting
+- the video.
        */
       if (
         event.target.closest(".sound-button")

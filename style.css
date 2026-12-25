@@ -13,8 +13,8 @@ html {
 }
 
 body {
-  background: #f4f3ef;
-  color: #171715;
+  background: #0d0d0c;
+  color: #f4f3ef;
 
   font-family:
     Inter,
@@ -46,16 +46,16 @@ video {
 ========================================================= */
 
 :root {
-  --bg: #f4f3ef;
-  --white: #ffffff;
-  --black: #171715;
-  --muted: #73736d;
-  --light: #deddd6;
+  --bg: #0d0d0c;
+  --white: #f4f3ef;
+  --black: #f4f3ef;
+  --muted: #9a9992;
+  --light: rgba(244, 243, 239, 0.12);
 
   --orange: #f39a13;
 
-  --glass: rgba(255, 255, 255, 0.55);
-  --glass-border: rgba(23, 23, 21, 0.12);
+  --glass: rgba(24, 24, 22, 0.65);
+  --glass-border: rgba(244, 243, 239, 0.12);
 
   --container: 1380px;
 
@@ -69,8 +69,8 @@ video {
 ========================================================= */
 
 body::selection {
-  background: #171715;
-  color: #fff;
+  background: var(--orange);
+  color: #0d0d0c;
 }
 
 .container {
@@ -102,7 +102,7 @@ body::selection {
 
   overflow: hidden;
 
-  background: #f4f3ef;
+  background: #0d0d0c;
 }
 
 .bg-grid {
@@ -112,12 +112,12 @@ body::selection {
 
   background-image:
     linear-gradient(
-      rgba(23, 23, 21, 0.035) 1px,
+      rgba(244, 243, 239, 0.035) 1px,
       transparent 1px
     ),
     linear-gradient(
       90deg,
-      rgba(23, 23, 21, 0.035) 1px,
+      rgba(244, 243, 239, 0.035) 1px,
       transparent 1px
     );
 
@@ -135,7 +135,7 @@ body::selection {
 
   letter-spacing: -0.08em;
 
-  color: rgba(23, 23, 21, 0.025);
+  color: rgba(244, 243, 239, 0.028);
 
   white-space: nowrap;
 }
@@ -159,9 +159,9 @@ body::selection {
   border-radius: 50%;
 
   background:
-    rgba(243, 154, 19, 0.08);
+    rgba(243, 154, 19, 0.11);
 
-  filter: blur(80px);
+  filter: blur(95px);
 }
 
 .orb-1 {
@@ -182,7 +182,7 @@ body::selection {
   height: 100%;
 
   background:
-    rgba(23, 23, 21, 0.05);
+    rgba(244, 243, 239, 0.05);
 
   top: 0;
 }
@@ -200,7 +200,7 @@ body::selection {
 
   inset: 0;
 
-  opacity: 0.025;
+  opacity: 0.04;
 
   background-image:
     url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");
@@ -238,10 +238,10 @@ body::selection {
   z-index: 1000;
 
   border:
-    1px solid rgba(23, 23, 21, 0.1);
+    1px solid rgba(244, 243, 239, 0.1);
 
   background:
-    rgba(244, 243, 239, 0.58);
+    rgba(13, 13, 12, 0.65);
 
   backdrop-filter:
     blur(18px);
@@ -260,10 +260,10 @@ body::selection {
 
 .nav.scrolled {
   background:
-    rgba(255, 255, 255, 0.72);
+    rgba(18, 18, 16, 0.85);
 
   box-shadow:
-    0 10px 40px rgba(23, 23, 21, 0.07);
+    0 10px 40px rgba(0, 0, 0, 0.45);
 }
 
 .nav.hidden {
@@ -279,6 +279,8 @@ body::selection {
   font-weight: 800;
 
   letter-spacing: -0.05em;
+
+  color: #f4f3ef;
 }
 
 .logo span {
@@ -298,14 +300,14 @@ body::selection {
 
   letter-spacing: 0.12em;
 
-  color: #555550;
+  color: #9e9d96;
 
   transition:
     color 0.3s ease;
 }
 
 .nav-link:hover {
-  color: var(--black);
+  color: #f4f3ef;
 }
 
 .nav-status {
@@ -321,7 +323,7 @@ body::selection {
 
   letter-spacing: 0.12em;
 
-  color: #666660;
+  color: #9e9d96;
 }
 
 .status-dot {
@@ -333,7 +335,7 @@ body::selection {
   background: #75a75c;
 
   box-shadow:
-    0 0 0 5px rgba(117, 167, 92, 0.1);
+    0 0 0 5px rgba(117, 167, 92, 0.15);
 }
 
 
@@ -376,7 +378,7 @@ body::selection {
 }
 
 .hero-intro .eyebrow {
-  color: var(--black);
+  color: #f4f3ef;
 
   font-weight: 700;
 
@@ -388,7 +390,7 @@ body::selection {
 
   letter-spacing: 0.16em;
 
-  color: #8a8982;
+  color: #8f8e87;
 }
 
 .hero-location {
@@ -396,7 +398,7 @@ body::selection {
 
   letter-spacing: 0.16em;
 
-  color: #77766f;
+  color: #8f8e87;
 }
 
 
@@ -432,7 +434,7 @@ body::selection {
 
   letter-spacing: 0.16em;
 
-  color: #8a8982;
+  color: #8f8e87;
 }
 
 .hero-title {
@@ -448,6 +450,8 @@ body::selection {
   text-transform: uppercase;
 
   max-width: 900px;
+
+  color: #f4f3ef;
 }
 
 .hero-title span {
@@ -477,10 +481,10 @@ body::selection {
   padding: 26px;
 
   background:
-    rgba(255, 255, 255, 0.48);
+    rgba(24, 24, 22, 0.62);
 
   border:
-    1px solid rgba(23, 23, 21, 0.1);
+    1px solid rgba(244, 243, 239, 0.1);
 
   border-radius: 20px;
 
@@ -491,7 +495,7 @@ body::selection {
     blur(20px);
 
   box-shadow:
-    0 30px 80px rgba(23, 23, 21, 0.06);
+    0 30px 80px rgba(0, 0, 0, 0.45);
 }
 
 .glass-index {
@@ -507,7 +511,7 @@ body::selection {
 }
 
 .hero-glass p {
-  color: #66655f;
+  color: #b5b4ad;
 
   font-size: 14px;
 
@@ -522,7 +526,7 @@ body::selection {
   height: 1px;
 
   background:
-    rgba(23, 23, 21, 0.1);
+    rgba(244, 243, 239, 0.12);
 
   margin:
     30px 0 15px;
@@ -539,7 +543,7 @@ body::selection {
 
   letter-spacing: 0.12em;
 
-  color: #8a8982;
+  color: #8f8e87;
 }
 
 
@@ -555,13 +559,13 @@ body::selection {
   padding-top: 16px;
 
   border-top:
-    1px solid rgba(23, 23, 21, 0.12);
+    1px solid rgba(244, 243, 239, 0.12);
 
   font-size: 9px;
 
   letter-spacing: 0.15em;
 
-  color: #77766f;
+  color: #8f8e87;
 }
 
 .hero-bottom span:nth-child(2) {
@@ -583,13 +587,13 @@ body::selection {
   overflow: hidden;
 
   border-top:
-    1px solid rgba(23, 23, 21, 0.12);
+    1px solid rgba(244, 243, 239, 0.12);
 
   border-bottom:
-    1px solid rgba(23, 23, 21, 0.12);
+    1px solid rgba(244, 243, 239, 0.12);
 
   background:
-    rgba(255, 255, 255, 0.25);
+    rgba(244, 243, 239, 0.03);
 
   backdrop-filter: blur(10px);
 
@@ -615,6 +619,8 @@ body::selection {
   letter-spacing: 0.16em;
 
   text-transform: uppercase;
+
+  color: #f4f3ef;
 }
 
 .marquee-track span:nth-child(even) {
@@ -657,7 +663,7 @@ body::selection {
 
   letter-spacing: 0.15em;
 
-  color: #8a8982;
+  color: #8f8e87;
 }
 
 .section-header h2 {
@@ -669,10 +675,12 @@ body::selection {
   letter-spacing: -0.07em;
 
   text-transform: uppercase;
+
+  color: #f4f3ef;
 }
 
 .section-header p {
-  color: #77766f;
+  color: #9e9d96;
 
   font-size: 14px;
 
@@ -715,15 +723,15 @@ body::selection {
 
   overflow: hidden;
 
-  background: #e4e3dd;
+  background: #171715;
 
   border-radius: 18px;
 
   border:
-    1px solid rgba(23, 23, 21, 0.1);
+    1px solid rgba(244, 243, 239, 0.1);
 
   box-shadow:
-    0 30px 80px rgba(23, 23, 21, 0.08);
+    0 30px 80px rgba(0, 0, 0, 0.5);
 }
 
 .project-video {
@@ -753,14 +761,16 @@ body::selection {
 
   letter-spacing: 0.12em;
 
+  color: #f4f3ef;
+
   background:
-    rgba(255, 255, 255, 0.65);
+    rgba(13, 13, 12, 0.72);
 
   backdrop-filter:
     blur(12px);
 
   border:
-    1px solid rgba(23, 23, 21, 0.08);
+    1px solid rgba(244, 243, 239, 0.12);
 
   border-radius: 100px;
 }
@@ -779,7 +789,7 @@ body::selection {
   border-radius: 50%;
 
   background:
-    rgba(255, 255, 255, 0.68);
+    rgba(13, 13, 12, 0.72);
 
   backdrop-filter:
     blur(12px);
@@ -814,7 +824,7 @@ body::selection {
 .project-number {
   font-size: 10px;
 
-  color: #8a8982;
+  color: #8f8e87;
 
   letter-spacing: 0.12em;
 }
@@ -828,10 +838,12 @@ body::selection {
   letter-spacing: -0.055em;
 
   margin-bottom: 22px;
+
+  color: #f4f3ef;
 }
 
 .project-info p {
-  color: #74736d;
+  color: #9e9d96;
 
   line-height: 1.7;
 
@@ -852,7 +864,7 @@ body::selection {
 
 .tags span {
   border:
-    1px solid rgba(23, 23, 21, 0.12);
+    1px solid rgba(244, 243, 239, 0.14);
 
   border-radius: 100px;
 
@@ -864,8 +876,10 @@ body::selection {
 
   letter-spacing: 0.1em;
 
+  color: #d6d5ce;
+
   background:
-    rgba(255, 255, 255, 0.3);
+    rgba(244, 243, 239, 0.04);
 }
 
 
@@ -894,7 +908,7 @@ body::selection {
 
   letter-spacing: 0.15em;
 
-  color: #8a8982;
+  color: #8f8e87;
 }
 
 .sub-header h2 {
@@ -908,12 +922,14 @@ body::selection {
   letter-spacing: -0.07em;
 
   text-transform: uppercase;
+
+  color: #f4f3ef;
 }
 
 .sub-header p {
   max-width: 320px;
 
-  color: #77766f;
+  color: #9e9d96;
 
   font-size: 14px;
 
@@ -944,13 +960,13 @@ body::selection {
 
   border-radius: 16px;
 
-  background: #e3e2dc;
+  background: #171715;
 
   border:
-    1px solid rgba(23, 23, 21, 0.1);
+    1px solid rgba(244, 243, 239, 0.1);
 
   box-shadow:
-    0 25px 60px rgba(23, 23, 21, 0.07);
+    0 25px 60px rgba(0, 0, 0, 0.45);
 }
 
 .vertical-media video {
@@ -979,7 +995,7 @@ body::selection {
 
   letter-spacing: 0.12em;
 
-  color: #77766f;
+  color: #8f8e87;
 }
 
 
@@ -1010,6 +1026,8 @@ body::selection {
   letter-spacing: -0.08em;
 
   text-transform: uppercase;
+
+  color: #f4f3ef;
 }
 
 .about-big span {
@@ -1021,7 +1039,7 @@ body::selection {
 }
 
 .about-copy p {
-  color: #6f6e68;
+  color: #a6a59e;
 
   font-size: 16px;
 
@@ -1041,8 +1059,10 @@ body::selection {
 
   letter-spacing: 0.13em;
 
+  color: #f4f3ef;
+
   border-bottom:
-    1px solid rgba(23, 23, 21, 0.25);
+    1px solid rgba(244, 243, 239, 0.3);
 
   padding-bottom: 7px;
 }
@@ -1054,7 +1074,7 @@ body::selection {
 
 .services-list {
   border-top:
-    1px solid rgba(23, 23, 21, 0.12);
+    1px solid rgba(244, 243, 239, 0.12);
 }
 
 .service {
@@ -1070,7 +1090,7 @@ body::selection {
   padding: 35px 0;
 
   border-bottom:
-    1px solid rgba(23, 23, 21, 0.12);
+    1px solid rgba(244, 243, 239, 0.12);
 
   transition:
     padding 0.5s var(--ease);
@@ -1084,7 +1104,7 @@ body::selection {
 .service > span {
   font-size: 10px;
 
-  color: #8a8982;
+  color: #8f8e87;
 }
 
 .service h3 {
@@ -1094,10 +1114,12 @@ body::selection {
   letter-spacing: -0.06em;
 
   font-weight: 500;
+
+  color: #f4f3ef;
 }
 
 .service p {
-  color: #77766f;
+  color: #9e9d96;
 
   font-size: 13px;
 
@@ -1111,7 +1133,7 @@ body::selection {
 
 .experience-list {
   border-top:
-    1px solid rgba(23, 23, 21, 0.12);
+    1px solid rgba(244, 243, 239, 0.12);
 }
 
 .experience-row {
@@ -1125,13 +1147,13 @@ body::selection {
   padding: 30px 0;
 
   border-bottom:
-    1px solid rgba(23, 23, 21, 0.12);
+    1px solid rgba(244, 243, 239, 0.12);
 }
 
 .experience-row span {
   font-size: 10px;
 
-  color: #8a8982;
+  color: #8f8e87;
 
   letter-spacing: 0.1em;
 }
@@ -1140,10 +1162,12 @@ body::selection {
   font-size: 20px;
 
   letter-spacing: -0.03em;
+
+  color: #f4f3ef;
 }
 
 .experience-row p {
-  color: #77766f;
+  color: #9e9d96;
 
   font-size: 13px;
 }
@@ -1181,7 +1205,7 @@ body::selection {
   margin-bottom: 100px;
 
   border-bottom:
-    1px solid rgba(23, 23, 21, 0.12);
+    1px solid rgba(244, 243, 239, 0.12);
 
   padding-bottom: 16px;
 }
@@ -1204,7 +1228,7 @@ body::selection {
 
   letter-spacing: 0.16em;
 
-  color: #8a8982;
+  color: #8f8e87;
 }
 
 .contact-inner h2 {
@@ -1220,6 +1244,8 @@ body::selection {
   font-weight: 800;
 
   text-transform: uppercase;
+
+  color: #f4f3ef;
 }
 
 .contact-inner h2 span {
@@ -1250,7 +1276,7 @@ body::selection {
 
   letter-spacing: 0.15em;
 
-  color: #8a8982;
+  color: #8f8e87;
 
   white-space: nowrap;
 }
@@ -1267,8 +1293,10 @@ body::selection {
 
   letter-spacing: -0.04em;
 
+  color: #f4f3ef;
+
   border-bottom:
-    1px solid rgba(23, 23, 21, 0.25);
+    1px solid rgba(244, 243, 239, 0.25);
 
   padding-bottom: 10px;
 
@@ -1304,7 +1332,7 @@ body::selection {
   padding-top: 18px;
 
   border-top:
-    1px solid rgba(23, 23, 21, 0.12);
+    1px solid rgba(244, 243, 239, 0.12);
 
   display: grid;
 
@@ -1315,7 +1343,7 @@ body::selection {
 
   letter-spacing: 0.15em;
 
-  color: #77766f;
+  color: #8f8e87;
 }
 
 .contact-bottom span:nth-child(2) {
@@ -1335,7 +1363,7 @@ body::selection {
   padding: 25px 0 35px;
 
   border-top:
-    1px solid rgba(23, 23, 21, 0.12);
+    1px solid rgba(244, 243, 239, 0.12);
 }
 
 .footer-inner {
@@ -1349,7 +1377,7 @@ body::selection {
 
   letter-spacing: 0.13em;
 
-  color: #77766f;
+  color: #8f8e87;
 }
 
 
@@ -1430,7 +1458,7 @@ body::selection {
   inset: 0;
 
   background:
-    rgba(20, 20, 18, 0.78);
+    rgba(0, 0, 0, 0.86);
 
   backdrop-filter:
     blur(15px);
@@ -1450,7 +1478,7 @@ body::selection {
   border-radius: 14px;
 
   box-shadow:
-    0 40px 100px rgba(0, 0, 0, 0.4);
+    0 40px 100px rgba(0, 0, 0, 0.65);
 }
 
 .modal-close {
@@ -1464,7 +1492,7 @@ body::selection {
 
   border: 0;
 
-  color: white;
+  color: #f4f3ef;
 
   font-size: 10px;
 
@@ -1682,6 +1710,7 @@ body::selection {
 
 }
 
+
 /* =========================================
    CONTINUOUS MOTION
 ========================================= */
@@ -1690,7 +1719,6 @@ body::selection {
   will-change: transform;
 }
 
-/* Slow background breathing */
 .bg-orb {
   animation: orbFloat 12s ease-in-out infinite alternate;
   will-change: transform;
@@ -1718,8 +1746,6 @@ body::selection {
   }
 }
 
-
-/* Background words slowly drift */
 .bg-word {
   animation: ghostDrift 18s ease-in-out infinite alternate;
   will-change: transform;
@@ -1743,8 +1769,6 @@ body::selection {
   }
 }
 
-
-/* Lines have very subtle movement */
 .bg-line {
   animation: lineFloat 10s ease-in-out infinite alternate;
 }
@@ -1759,8 +1783,6 @@ body::selection {
   }
 }
 
-
-/* Marquee should never feel dead */
 .marquee-track {
   animation: marqueeMove 24s linear infinite;
   will-change: transform;
@@ -1776,8 +1798,6 @@ body::selection {
   }
 }
 
-
-/* Video cards subtly respond */
 .project-media {
   transition:
     transform .8s cubic-bezier(.16, 1, .3, 1),
@@ -1788,8 +1808,6 @@ body::selection {
   transform: translateY(-8px) scale(1.012);
 }
 
-
-/* Video itself has a tiny cinematic zoom */
 .project-video {
   transition:
     transform 1.2s cubic-bezier(.16, 1, .3, 1),
@@ -1800,8 +1818,6 @@ body::selection {
   transform: scale(1.025);
 }
 
-
-/* Vertical cards */
 .vertical-card {
   transition:
     transform .8s cubic-bezier(.16, 1, .3, 1);
@@ -1820,8 +1836,6 @@ body::selection {
   transform: scale(1.018);
 }
 
-
-/* Text links */
 .text-link {
   transition:
     letter-spacing .5s cubic-bezier(.16, 1, .3, 1),
@@ -1833,8 +1847,6 @@ body::selection {
   transform: translateX(8px);
 }
 
-
-/* Services */
 .service {
   transition:
     transform .6s cubic-bezier(.16, 1, .3, 1),
@@ -1845,8 +1857,6 @@ body::selection {
   transform: translateX(10px);
 }
 
-
-/* Experience rows */
 .experience-row {
   transition:
     transform .6s cubic-bezier(.16, 1, .3, 1);
@@ -1856,8 +1866,6 @@ body::selection {
   transform: translateX(8px);
 }
 
-
-/* Buttons */
 button,
 a {
   transition:
@@ -1870,10 +1878,6 @@ a {
    FINAL INTERACTION OVERRIDES
 ========================================================= */
 
-/* ---------------------------------------------------------
-   NAV MOTION
---------------------------------------------------------- */
-
 .nav {
   transition:
     transform .65s var(--ease),
@@ -1884,11 +1888,6 @@ a {
   transform: translateY(-130%);
   opacity: 0;
 }
-
-
-/* ---------------------------------------------------------
-   CONTINUOUS BACKGROUND MOTION
---------------------------------------------------------- */
 
 .bg-word,
 .bg-orb,
@@ -1918,9 +1917,7 @@ a {
     lineFloat 11s ease-in-out infinite alternate;
 }
 
-
 @keyframes ghostFloat {
-
   from {
     margin-left: -12px;
     margin-top: 8px;
@@ -1930,12 +1927,9 @@ a {
     margin-left: 18px;
     margin-top: -15px;
   }
-
 }
 
-
 @keyframes orbFloat {
-
   from {
     margin-top: -10px;
     transform:
@@ -1955,12 +1949,9 @@ a {
         0
       ) scale(1.05);
   }
-
 }
 
-
 @keyframes lineFloat {
-
   from {
     margin-top: 0;
   }
@@ -1968,13 +1959,7 @@ a {
   to {
     margin-top: 12px;
   }
-
 }
-
-
-/* ---------------------------------------------------------
-   HERO GLASS
---------------------------------------------------------- */
 
 .hero-glass {
   will-change: transform;
@@ -1983,11 +1968,6 @@ a {
     transform .2s linear,
     box-shadow .6s var(--ease);
 }
-
-
-/* ---------------------------------------------------------
-   PROJECT HOVER
---------------------------------------------------------- */
 
 .video-wrap,
 .vertical-media {
@@ -2001,7 +1981,7 @@ a {
   transform: translateY(-7px);
 
   box-shadow:
-    0 40px 100px rgba(23,23,21,.12);
+    0 40px 100px rgba(0, 0, 0, 0.65);
 }
 
 .project-video {
@@ -2033,15 +2013,15 @@ a {
   padding: 0;
 
   border:
-    1px solid rgba(23,23,21,.12);
+    1px solid rgba(244, 243, 239, 0.16);
 
   background:
-    rgba(255,255,255,.68);
+    rgba(13, 13, 12, 0.72);
 
   backdrop-filter:
     blur(14px);
 
-  color: #171715;
+  color: #f4f3ef;
 
   transition:
     transform .4s var(--ease),
@@ -2053,22 +2033,16 @@ a {
   transform: scale(1.12);
 
   background:
-    rgba(255,255,255,.92);
+    rgba(24, 24, 22, 0.95);
 
   border-color:
-    rgba(243,154,19,.7);
+    rgba(243, 154, 19, 0.75);
 }
-
-
-/* Hide old text system if any remains */
 
 .sound-on,
 .sound-off {
   display: none !important;
 }
-
-
-/* New SVG icons */
 
 .sound-icon {
   width: 17px;
@@ -2102,9 +2076,6 @@ a {
   display: none;
 }
 
-
-/* MUTED STATE */
-
 .sound-button.is-muted .sound-icon-on {
   display: none;
 }
@@ -2113,22 +2084,12 @@ a {
   display: flex;
 }
 
-
-/* ---------------------------------------------------------
-   MAGNETIC ELEMENTS
---------------------------------------------------------- */
-
 .magnetic {
   will-change: transform;
 
   transition:
     transform .5s var(--ease);
 }
-
-
-/* ---------------------------------------------------------
-   TEXT LINKS
---------------------------------------------------------- */
 
 .text-link {
   display: inline-block;
@@ -2144,11 +2105,6 @@ a {
   letter-spacing: .03em;
 }
 
-
-/* ---------------------------------------------------------
-   SERVICES
---------------------------------------------------------- */
-
 .service {
   transition:
     transform .6s var(--ease),
@@ -2159,11 +2115,6 @@ a {
   transform: translateX(10px);
 }
 
-
-/* ---------------------------------------------------------
-   EXPERIENCE
---------------------------------------------------------- */
-
 .experience-row {
   transition:
     transform .6s var(--ease);
@@ -2173,11 +2124,6 @@ a {
   transform: translateX(10px);
 }
 
-
-/* ---------------------------------------------------------
-   VERTICAL CARDS
---------------------------------------------------------- */
-
 .vertical-card {
   transition:
     transform .7s var(--ease);
@@ -2186,11 +2132,6 @@ a {
 .vertical-card:hover {
   transform: translateY(-9px);
 }
-
-
-/* ---------------------------------------------------------
-   REDUCED MOTION
---------------------------------------------------------- */
 
 .reduced-motion *,
 .reduced-motion *::before,
@@ -2210,10 +2151,10 @@ a {
 
   padding: 9px 16px;
 
-  border: 1px solid rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(244, 243, 239, 0.25);
   border-radius: 999px;
 
-  color: inherit;
+  color: #f4f3ef;
   text-decoration: none;
 
   font-size: 11px;
@@ -2229,14 +2170,14 @@ a {
 }
 
 .resume-button:hover {
-  background: #111;
-  color: #fff;
-  border-color: #111;
+  background: #f4f3ef;
+  color: #0d0d0c;
+  border-color: #f4f3ef;
 }
 
 
 /* =========================================================
-   CUSTOM CURSOR — SINGLE CLEAN VERSION
+   CUSTOM CURSOR — SINGLE CLEAN VERSION (DARK THEME)
 ========================================================= */
 
 @media (hover: hover) and (pointer: fine) {
@@ -2279,7 +2220,7 @@ a {
   position: absolute;
   width: 7px;
   height: 7px;
-  background: var(--black);
+  background: #f4f3ef;
   border-radius: 50%;
   transform: translate(-50%, -50%);
   transition: transform 0.25s var(--ease), opacity 0.2s ease;
@@ -2289,7 +2230,7 @@ a {
   position: absolute;
   width: 40px;
   height: 40px;
-  border: 1px solid rgba(23, 23, 21, 0.35);
+  border: 1px solid rgba(244, 243, 239, 0.35);
   border-radius: 50%;
   transform: translate(-50%, -50%);
   transition:
@@ -2310,7 +2251,7 @@ a {
   text-transform: uppercase;
   white-space: nowrap;
   opacity: 0;
-  color: #171715;
+  color: #f4f3ef;
   transition: opacity 0.2s ease;
 }
 
@@ -2318,9 +2259,9 @@ a {
 .cursor.view .cursor-ring {
   width: 52px;
   height: 52px;
-  background: rgba(255, 255, 255, 0.28);
+  background: rgba(244, 243, 239, 0.08);
   backdrop-filter: blur(10px);
-  border-color: rgba(23, 23, 21, 0.22);
+  border-color: rgba(244, 243, 239, 0.25);
 }
 
 .cursor.play .cursor-ring {
@@ -2330,28 +2271,28 @@ a {
   border-color: rgba(243, 154, 19, 1);
 }
 .cursor.play .cursor-dot { opacity: 0; }
-.cursor.play .cursor-label { opacity: 1; color: #171715; }
+.cursor.play .cursor-label { opacity: 1; color: #0d0d0c; }
 
 .cursor.email .cursor-ring,
 .cursor.contact .cursor-ring {
   width: 72px;
   height: 72px;
-  background: #171715;
-  border-color: #171715;
+  background: #f4f3ef;
+  border-color: #f4f3ef;
 }
 .cursor.email .cursor-dot,
 .cursor.contact .cursor-dot { opacity: 0; }
 .cursor.email .cursor-label,
-.cursor.contact .cursor-label { opacity: 1; color: #f4f3ef; }
+.cursor.contact .cursor-label { opacity: 1; color: #0d0d0c; }
 
 .cursor.sound .cursor-ring {
   width: 52px;
   height: 52px;
-  background: rgba(255, 255, 255, 0.85);
-  border-color: rgba(23, 23, 21, 0.25);
+  background: rgba(24, 24, 22, 0.9);
+  border-color: rgba(244, 243, 239, 0.3);
 }
 .cursor.sound .cursor-dot { opacity: 0; }
-.cursor.sound .cursor-label { opacity: 1; color: #171715; }
+.cursor.sound .cursor-label { opacity: 1; color: #f4f3ef; }
 
 .cursor-hover .cursor-ring {
   width: 58px;

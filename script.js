@@ -242,8 +242,6 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!video) return;
 
 
-    /* Initial state */
-
     video.muted = true;
 
     updateSoundButton(button, video);
@@ -283,11 +281,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     video.addEventListener("click", (event) => {
 
-      /*
-- Ignore the click if it came from the sound button.
-- This prevents clicking the sound icon from restarting
-- the video.
-       */
       if (
         event.target.closest(".sound-button")
       ) {
@@ -300,6 +293,40 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
+  });
+
+
+  /* =======================================================
+     LAZY LOAD & SMART VIEWPORT PLAYBACK
+  ======================================================= */
+
+  const videoObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        const video = entry.target;
+
+        if (entry.isIntersecting) {
+          if (!video.src && video.dataset.src) {
+            video.src = video.dataset.src;
+            video.load();
+          }
+
+          video.play().catch(() => {});
+        } else {
+          if (!video.paused) {
+            video.pause();
+          }
+        }
+      });
+    },
+    {
+      rootMargin: "250px 0px 250px 0px",
+      threshold: 0.1
+    }
+  );
+
+  videos.forEach((video) => {
+    videoObserver.observe(video);
   });
 
 

@@ -816,7 +816,7 @@ body::selection {
 .project-info {
   display: flex;
 
-  gap: 28px;
+  gap: 0;
 
   align-items: flex-start;
 }
@@ -1081,7 +1081,7 @@ body::selection {
   display: grid;
 
   grid-template-columns:
-    70px 1fr minmax(250px, 0.618fr);
+    1fr minmax(250px, 0.618fr);
 
   align-items: center;
 
@@ -1578,12 +1578,11 @@ body::selection {
   }
 
   .service {
-    grid-template-columns:
-      50px 1fr;
+    grid-template-columns: 1fr;
   }
 
   .service p {
-    grid-column: 2;
+    grid-column: 1;
   }
 
   .experience-row {
@@ -1685,7 +1684,7 @@ body::selection {
   }
 
   .service {
-    grid-template-columns: 40px 1fr;
+    grid-template-columns: 1fr;
   }
 
   .service h3 {
@@ -1693,7 +1692,7 @@ body::selection {
   }
 
   .service p {
-    grid-column: 2;
+    grid-column: 1;
   }
 
   .footer-inner {
@@ -2323,12 +2322,10 @@ a {
   display: none !important;
 }
 
-/* Keep Services grid aligned now that the number column is hidden */
 .service {
   grid-template-columns: 1fr minmax(250px, 0.618fr);
 }
 
-/* Keep Project info tight without the number gap */
 .project-info {
   gap: 0;
 }
